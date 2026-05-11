@@ -1,0 +1,59 @@
+[
+    {
+        "name": "Дерик",
+        "series": [
+            {
+                "level": 1,
+                "rounds": 4,
+                "wins": 1,
+                "losses": 3,
+                "result": "series_lose"
+            },
+            {
+                "level": 1,
+                "rounds": 5,
+                "wins": 3,
+                "losses": 2,
+                "result": "series_win"
+            },
+            {
+                "level": 1,
+                "rounds": 5,
+                "wins": 3,
+                "losses": 2,
+                "result": "series_win"
+            }
+        ]
+    },
+    {
+        "name": "Андрей",
+        "series": [
+            {
+                "level": 1,
+                "rounds": 4,
+                "wins": 1,
+                "losses": 3,
+                "result": "series_lose"
+            }
+        ]
+    },
+    {
+        "name": "Вася",
+        "series": [
+            {
+                "level": 1,
+                "rounds": 3,
+                "wins": 0,
+                "losses": 3,
+                "result": "series_lose"
+            },
+            {
+                "level": 1,
+                "rounds": 4,
+                "wins": 1,
+                "losses": 3,
+                "result": "series_lose"
+            }
+        ]
+    }
+]
